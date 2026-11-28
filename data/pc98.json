@@ -680,6 +680,19 @@
             "kor": "잭 - 배덕의 여신"
         }
     },
+    "칭기스 칸 2": {
+        "developer": "KOEI",
+        "genre": "Strategy",
+        "loc_url": "https://cafe.naver.com/koeimod/987",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1987-12-00",
+        "title": {
+            "eng": "Genghis Khan 2",
+            "jpn": "蒼き狼と白き牝鹿 チンギス=ハン",
+            "kor": "푸른 늑대와 하얀 암사슴 - 칭기스 칸"
+        }
+    },
     "킹스 퀘스트 5": {
         "developer": "Sierra Online",
         "genre": "Advanture",
