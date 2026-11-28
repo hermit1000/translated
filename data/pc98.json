@@ -630,6 +630,18 @@
             "kor": "유신의 폭풍"
         }
     },
+    "유혹": {
+        "developer": "T2",
+        "genre": "ADV",
+        "loc_url": "https://cafe.naver.com/koeimod/990",
+        "localization": "로솔, 자외선, 천수도인",
+        "platform": "PC98",
+        "release": "1995-04-14",
+        "title": {
+            "jpn": "誘惑",
+            "kor": "유혹"
+        }
+    },
     "이스 2": {
         "developer": "Falcom",
         "genre": "Action RPG",
