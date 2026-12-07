@@ -49,6 +49,17 @@
             "kor": "네크로노미콘"
         }
     },
+    "노노무라 병원의 사람들": {
+        "developer": "Silky's",
+        "genre": "ADV",
+        "loc_url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=265674",
+        "localization": "찌니짱",
+        "release": "1994-06-30",
+        "title": {
+            "jpn": "野々村病院の人々",
+            "kor": "노노무라 병원의 사람들"
+        }
+    },
     "노부나가의 야망 2 - 전국판": {
         "developer": "KOEI",
         "genre": "Strategy",
@@ -83,6 +94,18 @@
         "title": {
             "jpn": "信長の野望 ~ 武将風雲録",
             "kor": "노부나가의 야망 4 - 무장풍운록"
+        }
+    },
+    "노부나가의 야망 5 - 패왕전 PK": {
+        "developer": "KOEI",
+        "genre": "Strategy",
+        "loc_url": "https://cafe.naver.com/koeimod/996",
+        "localization": "낭만엘리,천수도인",
+        "platform": "PC98",
+        "release": "1992-12-04",
+        "title": {
+            "jpn": "信長の野望 ~ 覇王伝",
+            "kor": "노부나가의 야망 5 - 패왕전 PK"
         }
     },
     "다크 세라핌": {
@@ -213,6 +236,19 @@
         "title": {
             "jpn": "東方幻想郷 ~ Lotus Land Story",
             "kor": "동방환상향 ~ Lotus Land Story"
+        }
+    },
+    "디자이어": {
+        "developer": "C's ware",
+        "genre": "ADV",
+        "loc_url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=264885",
+        "localization": "찌니짱,너부리",
+        "platform": "PC98",
+        "release": "1994-07-22",
+        "title": {
+            "eng": "Desire",
+            "jpn": "デザイア ~ 背徳の螺旋",
+            "kor": "디자이어 - 배덕의 나선"
         }
     },
     "라운드 워리어": {
@@ -492,6 +528,19 @@
             "kor": "수호전 - 천명의 맹세"
         }
     },
+    "스팀 하츠": {
+        "developer": "Giga",
+        "genre": "Shooting",
+        "loc_url": "https://cafe.naver.com/koeimod/1001",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1994-03-15",
+        "title": {
+            "eng": "Steam Hearts",
+            "jpn": "スチームハーツ",
+            "kor": "스팀 하츠"
+        }
+    },
     "시저1-로마는 하루 아침에 이루어지지 않았다": {
         "developer": "Artdink",
         "loc_url": "https://pc98library.tistory.com",
@@ -526,6 +575,17 @@
         "title": {
             "jpn": "暗黒千年王国 ~ マジカルキュービック",
             "kor": "암흑 천년왕국 - 매지컬 큐빅"
+        }
+    },
+    "애자매": {
+        "developer": "Silky's",
+        "genre": "ADV",
+        "loc_url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=265672",
+        "localization": "찌니짱",
+        "release": "1994-09-30",
+        "title": {
+            "jpn": "愛姉妹 ~ 二人の果実",
+            "kor": "애자매 - 두 사람의 과실"
         }
     },
     "어린 새의 지저귐": {
@@ -628,6 +688,18 @@
         "title": {
             "jpn": "維新の嵐",
             "kor": "유신의 폭풍"
+        }
+    },
+    "유작": {
+        "developer": "ELF",
+        "genre": "ADV",
+        "loc_url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=265675",
+        "localization": "찌니짱",
+        "platform": "PC98",
+        "release": "1995-08-25",
+        "title": {
+            "jpn": "遺作",
+            "kor": "유작,이사쿠"
         }
     },
     "유혹": {
@@ -907,6 +979,18 @@
         "title": {
             "jpn": "下級生",
             "kor": "하급생"
+        }
+    },
+    "하원기가의 일족": {
+        "developer": "Silky's",
+        "genre": "ADV",
+        "loc_url": "https://gall.dcinside.com/mgallery/board/view/?id=retrogame&no=265673",
+        "localization": "찌니짱",
+        "platform": "PC98",
+        "release": "1993-12-22",
+        "title": {
+            "jpn": "河原崎家の一族",
+            "kor": "하원기가의 일족, 카와라자키가의 일족"
         }
     },
     "항유기": {
