@@ -440,6 +440,32 @@
             "kor": "메타녀"
         }
     },
+    "배리어블 지오 1": {
+        "developer": "Giga",
+        "genre": "대전",
+        "loc_url": "https://cafe.naver.com/koeimod/1006",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1993-07-09",
+        "title": {
+            "eng": "Variable Geo",
+            "jpn": "ヴァリアブル･ジオ",
+            "kor": "배리어블 지오"
+        }
+    },
+    "배리어블 지오 2": {
+        "developer": "Giga",
+        "genre": "대전",
+        "loc_url": "https://cafe.naver.com/koeimod/1009",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1994-11-25",
+        "title": {
+            "eng": "Variable Geo 2",
+            "jpn": "ヴァリアブル･ジオ2 ~ 姫神舞闘譚",
+            "kor": "배리어블 지오 2 - 희신무투담"
+        }
+    },
     "브레인 박사의 성": {
         "developer": "Sierra Online",
         "genre": "Puzzle",
