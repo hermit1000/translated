@@ -491,6 +491,19 @@
             "kor": "브레인 박사의 성"
         }
     },
+    "브리간티": {
+        "developer": "Giga",
+        "genre": "Action RPG",
+        "loc_url": "https://cafe.naver.com/koeimod/1016",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1995-10-27",
+        "title": {
+            "eng": "Briganty - The root of darkness",
+            "jpn": "ブリガンティ ~ The roots of darkness",
+            "kor": "브리간티 - 어둠의 뿌리"
+        }
+    },
     "사립 깡패 여학원": {
         "collected": false,
         "developer": "BMP",
@@ -789,6 +802,18 @@
             "kor": "자이 메타녀"
         }
     },
+    "장갑기병 보톰즈": {
+        "developer": "Family Soft",
+        "genre": "Simulation",
+        "loc_url": "https://cafe.naver.com/koeimod/1017",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1996-11-22",
+        "title": {
+            "jpn": "装甲騎兵ボトムズ リアルバトル",
+            "kor": "장갑기병 보톰즈 The Real Battle"
+        }
+    },
     "잭 - 배덕의 여신": {
         "developer": "Silky's",
         "genre": "ADV",
@@ -987,7 +1012,7 @@
         "developer": "KOEI",
         "genre": "Simulation",
         "loc_url": "https://cafe.naver.com/koeimod/828",
-        "localization": "천수도인",
+        "localization": "천수도인,테스터",
         "platform": "PC98",
         "release": "1994-10-01",
         "title": {
