@@ -11,6 +11,18 @@
             "kor": "감금"
         }
     },
+    "과학닌자대 갓챠맨": {
+        "developer": "Family Soft",
+        "genre": "Strategy",
+        "loc_url": "https://cafe.naver.com/koeimod/1027",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1994-09-07",
+        "title": {
+            "jpn": "科学忍者隊ガッチャマン ~ 倒せ! ギャラクター",
+            "kor": "과학닌자대 갓챠맨 - 쓰러뜨려라! 갤랙터"
+        }
+    },
     "그레이스톤 사가 외전 - 동난의 마도": {
         "developer": "Pegasus Japan",
         "genre": "RPG",
