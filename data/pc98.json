@@ -790,6 +790,30 @@
             "kor": "유혹"
         }
     },
+    "음수환몽": {
+        "developer": "Ringer Bell",
+        "genre": "화투",
+        "loc_url": "https://cafe.naver.com/koeimod/1034",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1993-12-15",
+        "title": {
+            "jpn": "淫獣幻夢",
+            "kor": "음수환몽"
+        }
+    },
+    "음수환몽2 - 브레인 버스트!!": {
+        "developer": "Ringer Bell",
+        "genre": "퀴즈",
+        "loc_url": "https://cafe.naver.com/koeimod/1039",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1994-04-28",
+        "title": {
+            "jpn": "淫獣幻夢2 ~ Brain Burst!!",
+            "kor": "음수환몽2 - 브레인 버스트!!"
+        }
+    },
     "이스 2": {
         "developer": "Falcom",
         "genre": "Action RPG",
@@ -1143,6 +1167,18 @@
         "title": {
             "jpn": "魂の門 ~ ダンテ ｢神曲｣ より",
             "kor": "천국의 문 - 단테의 신곡에서"
+        }
+    },
+    "화선궁 - 라이카": {
+        "developer": "Ringer Bell",
+        "genre": "화투",
+        "loc_url": "https://cafe.naver.com/koeimod/1037",
+        "localization": "천수도인",
+        "platform": "PC98",
+        "release": "1994-09-22",
+        "title": {
+            "jpn": "花仙宮 ~ 蕾花",
+            "kor": "화선궁 - 라이카"
         }
     }
 }
